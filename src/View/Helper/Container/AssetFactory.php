@@ -88,7 +88,9 @@ final class AssetFactory
         $map = ConfigPath::array($config, 'view_helper_config', 'asset', 'resource_map');
 
         foreach ([ThemeResolver::DEFAULT_THEME, $active] as $name) {
-            self::assertSegment(name: $name);
+            self::assertSegment(
+                name: $name,
+            );
 
             /** @var array<string, string> $values */
             $values = ConfigPath::array($assets, $name);
